@@ -29,7 +29,7 @@ jobs:
 | `policy` | `default` | `pqc-key-material`, `csprng-stream`, `ml-kem-ciphertext`, `rf-telemetry-trace` |
 | `fail-on-inconclusive` | `false` | Fail on inputs too small for a verdict (under 64 bytes) |
 | `upload-sarif` | `true` | Needs `security-events: write`; code scanning on private repos requires GitHub Advanced Security |
-| `version` | `v0.5.1` | Release to run; the action verifies a pinned SHA-256 before executing |
+| `version` | `v0.5.2` | Release to run (`v0.5.1`, `v0.5.2` pinned); verifies SHA-256 before executing |
 
 ## What the verdicts mean
 
