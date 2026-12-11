@@ -29,7 +29,7 @@ jobs:
 | `policy` | `default` | `pqc-key-material`, `csprng-stream`, `ml-kem-ciphertext`, `rf-telemetry-trace`, `firmware-image` |
 | `fail-on-inconclusive` | `false` | Fail on inputs too small for a verdict (under 64 bytes) |
 | `upload-sarif` | `true` | Needs `security-events: write`; code scanning on private repos requires GitHub Advanced Security |
-| `version` | `v0.6.3` | Release to run (`v0.5.1`, `v0.5.2`, `v0.6.0`, `v0.6.1`, `v0.6.2`, `v0.6.3` pinned); verifies SHA-256 before executing |
+| `version` | `v0.6.4` | Release to run (`v0.5.1`, `v0.5.2`, `v0.6.0`, `v0.6.1`, `v0.6.2`, `v0.6.3`, `v0.6.4` pinned); verifies SHA-256 before executing |
 
 ## What the verdicts mean
 

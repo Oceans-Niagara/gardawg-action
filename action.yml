@@ -24,7 +24,7 @@ inputs:
   version:
     description: 'Gardawg release to use. Only versions with a pinned checksum in this action are supported.'
     required: false
-    default: 'v0.6.3'
+    default: 'v0.6.4'
 
 runs:
   using: composite
@@ -46,7 +46,14 @@ runs:
             exit 1 ;;
         esac
         case "${GARDAWG_VERSION}:${asset}" in
-          v0.6.3:gardawg-linux-x86_64)
+          v0.6.4:gardawg-linux-x86_64)
+            sha=4324f3dab45dbc0f458bc0f8ab93087a6f942d22b3958fcfe0158468d164f9fb ;;
+          v0.6.4:gardawg-macos-arm64)
+            sha=3fdaf23a40ee86b04a2685a75cf3b7830e135b9816ecb235d367b93ed8432725 ;;
+          v0.6.4:gardawg-macos-x86_64)
+            sha=26dd35f18c1391d40ed41b2d3c75e4e6e66879ff0d2fcec19db89e68eef6d020 ;;
+          v0.6.4:gardawg-windows-x86_64.exe)
+            sha=03be445ad4943c4e4316e04e9f7c29d327087dfaa8b6ffff6e779426ee1c34f6 ;;          v0.6.3:gardawg-linux-x86_64)
             sha=1f6741becd305bd2d4dc0ec8d9603f2eb2eb6079bbb67e4ed6f70f30af260956 ;;
           v0.6.3:gardawg-macos-arm64)
             sha=1231e79f8722c972e1c9c9510b64fd42f6d71a687a8506340aae3b608aec447d ;;
@@ -94,7 +101,7 @@ runs:
           v0.5.1:gardawg-windows-x86_64.exe)
             sha=a6ef93e80426796600e07e641b925354b4cfb71e10f80e58ec16dd39a6e2e2c6 ;;
           *)
-            echo "::error::Unsupported version $GARDAWG_VERSION (this action pins checksums for v0.5.1, v0.5.2, v0.6.0, v0.6.1, v0.6.2 and v0.6.3)"
+            echo "::error::Unsupported version $GARDAWG_VERSION (this action pins checksums for v0.5.1, v0.5.2, v0.6.0, v0.6.1, v0.6.2, v0.6.3 and v0.6.4)"
             exit 1 ;;
         esac
         bin="$RUNNER_TEMP/$asset"
