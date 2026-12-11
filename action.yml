@@ -10,7 +10,7 @@ inputs:
     description: 'File to audit (raw bytes)'
     required: true
   policy:
-    description: 'default | pqc-key-material | csprng-stream | ml-kem-ciphertext | rf-telemetry-trace'
+    description: 'default | pqc-key-material | csprng-stream | ml-kem-ciphertext | rf-telemetry-trace | firmware-image'
     required: false
     default: 'default'
   fail-on-inconclusive:
